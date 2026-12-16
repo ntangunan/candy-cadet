@@ -1,0 +1,80 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# ==========================================
+# Dashboard
+# ==========================================
+
+# dependencies
+dashboard/node_modules
+dashboard/.pnp
+dashboard.pnp.*
+dashboard.yarn/*
+!dashboard.yarn/patches
+!dashboard.yarn/plugins
+!dashboard.yarn/releases
+!dashboard.yarn/versions
+
+# testing
+dashboard/coverage
+
+# next.js
+dashboard/.next/
+dashboard/out/
+
+# production
+dashboard/build
+
+# misc
+dashboard/.DS_Store
+dashboard/*/.pem
+
+# debug
+dashboard/npm-debug.log*
+dashboard/yarn-debug.log*
+dashboard/yarn-error.log*
+dashboard/.pnpm-debug.log*
+
+# vercel
+dashboard/.vercel
+
+# typescript
+dashboard/*.tsbuildinfo
+dashboard/next-env.d.ts
+
+# ==========================================
+# Firmware
+# ==========================================
+
+firmware/.pio
+firmware/.vscode/.browse.c_cpp.db*
+firmware/.vscode/c_cpp_properties.json
+firmware/.vscode/launch.json
+firmware/.vscode/ipch
+
+# ==========================================
+# Python virtual environments
+# ==========================================
+
+.venv/
+venv/
+env/
+
+# python cache
+__pycache__/
+*.py[cod]
+
+# ==========================================
+# Python testing and linting
+# ==========================================
+
+.pytest_cache/
+/mypy_cache
+.ruff_cache/
+
+# ==========================================
+# Environment variables / secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
