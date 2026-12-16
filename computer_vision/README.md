@@ -70,13 +70,17 @@ python -m pip install --upgrade pip
 python -m pip install ultralytics
 ```
 
-Then run:
+To view live camera footage with streaming to port 5000 run:
 
 ```bash
-python -m computer_vision.main --picamera
+python -m computer_vision.stream
 ```
 
-If you use a USB webcam on the Pi instead, omit `--picamera`.
+To view live camera footage with object detection and streaming to port 5001 run:
+
+```bash
+python -m computer_vision.main
+```
 
 **Note:** Ultralytics/PyTorch inference on a Pi 5 CPU can be slow. This is a
 functional baseline for learning and pipeline validation, not a promise of
