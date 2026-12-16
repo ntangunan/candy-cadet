@@ -1,3 +1,5 @@
+"""Candy Cadet real-time video stream footage. Port 5000."""
+
 from flask import Flask, Response
 from picamera2 import Picamera2
 import cv2
@@ -20,7 +22,10 @@ def generate_frames():
         frame = camera.capture_array()
 
         # Convert RGB to BGR for OpenCV encoding
-        frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
+        # not needed because Picamera2's RGB888 output is already 
+        # arranged in BGR byte order which is what OpenCV expects
+        # frame = cv2.cvtColor(frame, cv2.COLOR_RGB2BGR)
+        # success, buffer = cv2.imencode(".jpg", frame)
 
         success, buffer = cv2.imencode(".jpg", frame)
 
